@@ -3,8 +3,8 @@ function main(): void {
   welcome(projectName);
 }
 
-function welcome(name) {
-  return "Hello, " + name.toLowerCase();
+function welcome(name: string): void {
+  console.log("Hello, " + name.toLowerCase());
 }
 
 main();

@@ -1,9 +1,9 @@
-"use strict";
 function main() {
     const projectName = "support.ai";
     welcome(projectName);
 }
 function welcome(name) {
-    return "Hello, " + name.toLowerCase();
+    console.log("Hello, " + name.toLowerCase());
 }
 main();
+export {};
